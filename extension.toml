@@ -3,7 +3,7 @@ name = "Risor"
 version = "0.0.2"
 schema_version = 1
 authors = ["Sergio Rubio <rubiojr@rbel.co>"]
-description = "Risor language extension"
+description = "Fast and flexible scripting for Go developers and DevOps."
 repository = "https://github.com/rubiojr/zed-risor"
 path_suffixes = ["risor", "rsr"]
 
